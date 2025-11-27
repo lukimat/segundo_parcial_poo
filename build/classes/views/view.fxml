@@ -15,7 +15,7 @@
          <font><Font name="System Bold" size="14.0" /></font>
       </Label>
       
-      <TableView fx:id="tablaProductos" layoutX="4.0" layoutY="55.0" prefHeight="391.0" prefWidth="324.0">
+      <TableView fx:id="tablaProductos" layoutX="4.0" layoutY="55.0" prefHeight="391.0" prefWidth="411.0">
         <columns>
           <TableColumn fx:id="colNombre" prefWidth="120.0" text="Nombre" />
           <TableColumn fx:id="colPrecio" prefWidth="100.0" text="Precio" />
@@ -33,8 +33,8 @@
          <font><Font name="System Bold" size="14.0" /></font>
       </Label>
       
-      <ListView fx:id="listaCarrito" layoutX="782.0" layoutY="55.0" prefHeight="330.0" prefWidth="220.0" />
+      <ListView fx:id="listaCarrito" layoutX="630.0" layoutY="55.0" prefHeight="345.0" prefWidth="372.0" />
 
-      <Button layoutX="828.0" layoutY="395.0" mnemonicParsing="false" onAction="#confirmarCompra" prefHeight="35.0" prefWidth="174.0" text="Confirmar compra" />
+      <Button layoutX="831.0" layoutY="411.0" mnemonicParsing="false" onAction="#confirmarCompra" prefHeight="35.0" prefWidth="174.0" text="Confirmar compra" />
    </children>
 </AnchorPane>
